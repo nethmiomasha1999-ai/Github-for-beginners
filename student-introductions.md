@@ -1,4 +1,4 @@
-# 👋 Student Introductions
+gitg# 👋 Student Introductions
 
 Welcome to our GitHub learning community! Please add your introduction below following the template.
 
@@ -19,9 +19,15 @@ Welcome to our GitHub learning community! Please add your introduction below fol
 ### Omasha
 - **GitHub Username:** @nethmiomasha1999-ai
 - **Location:** Matara
-- **Background:** Statistics
-- **Learning Goals:** Learn Git/GitHub and contribute to projects
-- **Fun Fact:**  I enjoy hiking and photography
-- **Date Added:**  January 30, 2026
+- **Background:** Statistics and Data Science
+- **Learning Goals:** To go abroad for higher studies 
+- **Fun Fact:** Eager tp learn though experiences.
+- **Date Added:** January 29, 2026
 
-
+### [Your Name Here]
+- **GitHub Username:** @yourusername
+- **Location:** 
+- **Background:** 
+- **Learning Goals:** 
+- **Fun Fact:** 
+- **Date Added:**
